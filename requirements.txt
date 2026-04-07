@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+kagglehub
+scipy
+statsmodels
+openpyxl
+plotly
+sqlalchemy
+mysql-connector-python
+pymysql
+
+
+
